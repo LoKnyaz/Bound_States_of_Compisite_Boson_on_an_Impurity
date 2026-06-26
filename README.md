@@ -16,3 +16,8 @@ The repository includes sample output data for all obtained states which demonst
 1. Impurity strength 
 2. Bound state energy 
 3. Bound stste energy counted from the bottom of the energy band
+
+# Tech Stack
+- **Language:** Python 3.9+
+- **Libraries:** NumPy, SciPy, Matplotlib (for plotting)
+  
