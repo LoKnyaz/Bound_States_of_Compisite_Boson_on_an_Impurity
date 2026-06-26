@@ -1,4 +1,4 @@
-# Bound States of Composite Boson on an Impurity
+# Bound States of a Composite Boson on an Impurity
 
 Numerical calculations of energies of bound states of a composite boson on a single impurity.
 
